@@ -1,4 +1,4 @@
-const CACHE='cultural-studies-sprint-20261207-v3';
+const CACHE='cultural-studies-sprint-20261207-v4';
 const files=['./','./index.html','./style.css','./icon.svg','./market.svg','./curriculum.js','./papers.js','./distinctions.js','./app.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('cultural-studies-sprint-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
