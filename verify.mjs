@@ -8,3 +8,7 @@ for(const p of papers){assert.equal(p.mc.length,6);assert.equal(p.writing.length
 console.log(units.length+' units, '+units.reduce((s,u)=>s+u.cards.length,0)+' flashcards, '+seen.size+' distinct paper tasks verified.');
 
 assert.equal(distinctions.length,18);for(const q of distinctions){assert.equal(q.length,5);assert.ok(units[q[0]]);assert.ok(q.slice(1).every(Boolean));assert.notEqual(q[2],q[3])}
+
+const briefs=vm.runInNewContext(read(new URL('readings.js',import.meta.url),'utf8')+';readingBriefs');
+assert.deepEqual(Array.from(briefs,r=>r.id),['saussure','hall','barthes','anderson']);
+for(const r of briefs)for(const k of ['name','title','claim','argument','case','ask','answer','source','de'])assert.ok(r[k]);

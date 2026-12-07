@@ -5,6 +5,7 @@ An independent English-language study companion for Introduction to Cultural Stu
 
 - Two routes organised around the scheduled written tests on 8 December 2026 and 2 February 2027.
 - Eleven units with reading references, 18 concept checks, 61 active-recall cards with a review pile, four close-reading exercises and printable revision sheets.
+- [Four reading summaries](https://sirmrba.github.io/cultural-studies-sprint/#readings) cover Saussure (via Hall), Hall, Barthes and Anderson. Each includes its course source and a worked comparison.
 - Four original mock papers. Each has six single-choice questions and two analytical writing tasks. Objective answers are scored automatically. Written answers have worked examples and three separately markable criteria each.
 - Optional 25-minute practice timer, saved drafts, a mistake notebook and offline access after a successful first load.
 - Scores and drafts stay in the current browser. No accounts, analytics or external runtime dependencies.
